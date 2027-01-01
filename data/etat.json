@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31",
- "recus": 15573,
- "retenus": 14537,
- "ouverts": 6240,
- "resultats": 105269,
- "avec_historique": 5461,
+ "date": "2027-01-01",
+ "recus": 15463,
+ "retenus": 14440,
+ "ouverts": 6202,
+ "resultats": 105276,
+ "avec_historique": 5433,
  "fiches_entreprises": 8911,
- "relances": 8648,
- "villes": 420,
- "pages_indexables": 33703,
- "poids_mo": 329
+ "relances": 8719,
+ "villes": 415,
+ "pages_indexables": 33655,
+ "poids_mo": 328
 }
